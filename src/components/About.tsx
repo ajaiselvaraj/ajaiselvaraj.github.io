@@ -28,7 +28,7 @@ export const About: React.FC = () => {
 
   const highlights = [
     { value: "SIH 2025", label: "Grand Finale 1st Place", detail: "EHV Substation Digital Twin" },
-    { value: "SUVIDHA", label: "2nd Runner-up 2026", detail: "10-Model AI Civic Platform" },
+    { value: "SUVIDHA", label: "Runner-up 2026", detail: "10-Model AI Civic Platform" },
     { value: "Enterprise POS", label: "Production Active", detail: "Gold Showroom Hardware POS" },
     { value: "2028", label: "B.Tech Graduation", detail: "CS & Business Systems" },
   ];
@@ -53,10 +53,11 @@ export const About: React.FC = () => {
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 p-5 rounded-card liquid-glass-subtle border border-black/5 dark:border-white/10 mb-6">
               <img
                 src="/images/ajai-selvaraj-profile.jpg"
-                alt="Ajai Selvaraj"
-                width={88}
-                height={88}
+                alt="Professional portrait of Ajai Selvaraj, Software Engineer and AI Systems Developer"
+                width={894}
+                height={1024}
                 loading="lazy"
+                decoding="async"
                 className="w-20 h-20 rounded-full object-cover object-top ring-2 ring-black/10 dark:ring-white/20 shrink-0 shadow-md filter grayscale hover:grayscale-0 transition-all duration-300"
               />
               <div className="space-y-1 text-center sm:text-left">
@@ -67,19 +68,19 @@ export const About: React.FC = () => {
                   B.Tech Computer Science &amp; Business Systems (Expected 2028)
                 </p>
                 <p className="text-xs text-[#555555] dark:text-[#A1A1A6] pt-1">
-                  Primary Subject • Software Engineer &amp; AI Systems Developer. Focused on physical, civil, and industrial hardware-software coupling.
+                  Ajai Selvaraj — Software Engineer &amp; AI Systems Developer.
                 </p>
               </div>
             </div>
 
             <p>
-              I am a <strong className="text-[#111111] dark:text-[#FFFFFF] font-medium">Computer Science &amp; Business Systems student</strong> and software engineer dedicated to building intelligent systems that solve high-stakes physical and civil engineering challenges.
+              I’m Ajai Selvaraj, a <strong className="text-[#111111] dark:text-[#FFFFFF] font-medium">Software Engineer &amp; AI Systems Developer</strong> and Computer Science &amp; Business Systems student. I build software spanning artificial intelligence, machine learning, digital twin technology and computer vision.
             </p>
             <p>
-              Rather than assembling superficial AI demos, my engineering focus centers on <strong className="text-[#111111] dark:text-[#FFFFFF] font-medium">end-to-end reliability</strong>: from sub-milligram RS-232 serial hardware integration and geodetic coordinate projections, to 3D WebGL telemetry twins and deterministic anti-hallucination validation layers.
+              My interests include full-stack development and enterprise software, using React and TypeScript, Python and FastAPI, and Flutter. I focus on <strong className="text-[#111111] dark:text-[#FFFFFF] font-medium">end-to-end reliability</strong>, from offline-first applications to real-time digital twins.
             </p>
             <p>
-              Whether competing at national hackathons like the <strong className="text-[#111111] dark:text-[#FFFFFF] font-medium">Smart India Hackathon</strong> or deploying commercial POS infrastructure into operating South Indian retail showrooms, I design for performance, architectural transparency, and verified data integrity.
+              I am a <strong className="text-[#111111] dark:text-[#FFFFFF] font-medium">Smart India Hackathon 2025 Winner</strong> and SUVIDHA 2026 Runner-up. My projects include AI Jewellery POS for Prema Jewellery, an AI/ML Digital Twin for EHV Substations, AAZHI and Vikshana.
             </p>
 
             <div className="pt-4 flex flex-wrap items-center gap-6 text-xs font-mono text-[#777777] dark:text-[#A1A1A6]">

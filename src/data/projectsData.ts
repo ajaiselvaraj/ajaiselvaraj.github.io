@@ -35,7 +35,7 @@ export interface CaseStudyData {
 export const flagshipProjects: CaseStudyData[] = [
   {
     id: "ehv-digital-twin",
-    title: "EHV Digital Twin Substation",
+    title: "AI/ML Digital Twin for EHV Substations",
     subtitle: "AI/ML Real-Time Telemetry & 3D Predictive Simulation Platform",
     category: "Industrial AI & Digital Twin",
     achievementBadge: "SIH 2025 Winner",
@@ -113,7 +113,7 @@ export const flagshipProjects: CaseStudyData[] = [
     title: "AAZHI (SUVIDHA Civic Helpdesk)",
     subtitle: "Multimodal Voice-Driven Municipal Grievance & AI Routing Platform",
     category: "GovTech & Civic AI",
-    achievementBadge: "SUVIDHA 2026 2nd Runner-up",
+    achievementBadge: "SUVIDHA 2026 Runner-up",
     tags: ["FastAPI", "React 19", "Scikit-Learn", "DBSCAN", "Gemini 2.5 Flash", "Speech AI"],
     summary: "Multimodal smart urban digital helpdesk featuring 10 AI models for voice-guided grievance intake, fraud prevention, automated department routing, and DBSCAN geographic hotspot clustering.",
     githubUrl: "https://github.com/ajaiselvaraj/AAZHI",
@@ -190,7 +190,7 @@ export const flagshipProjects: CaseStudyData[] = [
       },
     ],
     verifiedResults: [
-      { metric: "Hackathon Placement", value: "2nd Runner-up", description: "SUVIDHA 2026 National Hackathon" },
+      { metric: "Hackathon Placement", value: "Runner-up", description: "SUVIDHA 2026 National Hackathon" },
       { metric: "AI Model Suite", value: "10 Models", description: "Fully decoupled predictive, spatial, and generative engines" },
       { metric: "Forecast Window", value: "7 Days", description: "Daily municipal grievance volume prediction" },
       { metric: "Speech Integration", value: "Multimodal", description: "Zero-keyboard kiosk voice grievance intake" },
@@ -198,7 +198,7 @@ export const flagshipProjects: CaseStudyData[] = [
   },
   {
     id: "prema-jewellery-pos",
-    title: "Prema Jewellery POS",
+    title: "AI Jewellery POS – Prema Jewellery",
     subtitle: "Retail Point of Sale & Store Billing System",
     category: "Retail POS System",
     achievementBadge: "Active Production Deployment",

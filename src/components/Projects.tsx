@@ -102,10 +102,11 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
                 {/* Title & Description */}
                 <div className="space-y-2.5">
                   <h3
-                    onClick={() => onSelectProject(project)}
                     className="text-2xl font-semibold text-[#111111] dark:text-[#FFFFFF] tracking-tight hover:underline cursor-pointer"
                   >
-                    {project.title}
+                    <button type="button" onClick={() => onSelectProject(project)} className="text-left">
+                      {project.title}
+                    </button>
                   </h3>
                   <p className="text-xs sm:text-sm text-[#777777] dark:text-[#A1A1A6] font-normal leading-relaxed">
                     {project.summary}

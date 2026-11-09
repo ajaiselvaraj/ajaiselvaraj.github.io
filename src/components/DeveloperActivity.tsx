@@ -7,7 +7,7 @@ export const DeveloperActivity: React.FC = () => {
     {
       name: "AAZHI",
       url: "https://github.com/ajaiselvaraj/AAZHI",
-      description: "SUVIDHA 2026 2nd Runner-up: 10-model multimodal voice grievance helpdesk and DBSCAN spatial hotspot clustering.",
+      description: "SUVIDHA 2026 Runner-up: 10-model multimodal voice grievance helpdesk and DBSCAN spatial hotspot clustering.",
       language: "Python / FastAPI",
       stars: "Flagship",
       status: "Public Open Access"

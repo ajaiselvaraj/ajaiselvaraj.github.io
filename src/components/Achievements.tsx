@@ -14,12 +14,12 @@ export const Achievements: React.FC = () => {
       icon: Trophy
     },
     {
-      badge: "2nd Runner-up",
+      badge: "Runner-up",
       title: "SUVIDHA 2026 National Civic Tech Hackathon",
       organization: "National Civic Innovation Initiative",
       role: "Lead AI Engineer & Defense Presenter",
       description: "Developed AAZHI, a 10-model multimodal voice-enabled municipal helpdesk integrating Web Speech API, automated department triage with token attributions, TF-IDF duplicate prevention, and DBSCAN geographic hotspot clustering.",
-      metrics: ["2nd Runner-up Award", "10 Decoupled AI Models", "Zero-Keyboard Civic Kiosk"],
+      metrics: ["Runner-up Award", "10 Decoupled AI Models", "Zero-Keyboard Civic Kiosk"],
       icon: Award
     },
     {

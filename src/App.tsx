@@ -67,7 +67,7 @@ function App() {
         const projectId = hash.replace('#case-study/', '');
         const found = flagshipProjects.find((p) => p.id === projectId);
         if (found) setSelectedCaseStudy(found);
-      } else if (!hash.startsWith('#case-study') && selectedCaseStudy) {
+      } else if (!hash.startsWith('#case-study')) {
         setSelectedCaseStudy(null);
       }
     };

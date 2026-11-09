@@ -42,7 +42,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isDark, toggleTheme, activeSecti
       >
         {/* Brand / Logo */}
         <a
-          href="#"
+          href="#hero"
           className="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-[#111111] dark:text-[#FFFFFF] group"
         >
           <span className="w-2.5 h-2.5 rounded-full bg-[#111111] dark:bg-[#FFFFFF] transition-transform duration-300 group-hover:scale-125" />

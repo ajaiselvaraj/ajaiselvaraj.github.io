@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
+import { XIcon } from './XIcon';
 import emailjs from '@emailjs/browser';
-import { Mail, Github, Linkedin, Twitter, Instagram, Send, MapPin, Clock } from 'lucide-react';
+import { Mail, Github, Linkedin, Instagram, Send, MapPin, Clock } from 'lucide-react';
 
 export const Contact: React.FC = () => {
   const formRef = useRef<HTMLFormElement>(null);
@@ -141,6 +142,7 @@ export const Contact: React.FC = () => {
               <div className="grid grid-cols-2 gap-2 text-xs font-mono">
                 <a
                   href="https://github.com/ajaiselvaraj"
+                  aria-label="Ajai Selvaraj on GitHub"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 p-3 rounded-control liquid-glass hover:bg-black/5 dark:hover:bg-white/10 text-[#111111] dark:text-[#FFFFFF] transition-colors"
@@ -151,6 +153,7 @@ export const Contact: React.FC = () => {
 
                 <a
                   href="https://www.linkedin.com/in/ajaiselvaraj-/"
+                  aria-label="Ajai Selvaraj on LinkedIn"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 p-3 rounded-control liquid-glass hover:bg-black/5 dark:hover:bg-white/10 text-[#111111] dark:text-[#FFFFFF] transition-colors"
@@ -161,16 +164,18 @@ export const Contact: React.FC = () => {
 
                 <a
                   href="https://x.com/ajaiselvaraj_/"
+                  aria-label="Ajai Selvaraj on X"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 p-3 rounded-control liquid-glass hover:bg-black/5 dark:hover:bg-white/10 text-[#111111] dark:text-[#FFFFFF] transition-colors"
                 >
-                  <Twitter size={14} />
+                  <XIcon size={14} />
                   <span>X / Twitter</span>
                 </a>
 
                 <a
                   href="https://www.instagram.com/ajaiselvaraj_/"
+                  aria-label="Ajai Selvaraj on Instagram"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 p-3 rounded-control liquid-glass hover:bg-black/5 dark:hover:bg-white/10 text-[#111111] dark:text-[#FFFFFF] transition-colors"

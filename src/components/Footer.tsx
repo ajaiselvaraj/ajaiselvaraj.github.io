@@ -1,5 +1,6 @@
 import React from 'react';
-import { ArrowUp, Github, Linkedin, Twitter, Instagram } from 'lucide-react';
+import { XIcon } from './XIcon';
+import { ArrowUp, Github, Linkedin, Instagram } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -29,7 +30,7 @@ export const Footer: React.FC = () => {
               href="https://github.com/ajaiselvaraj"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="GitHub profile"
+              aria-label="Ajai Selvaraj on GitHub"
               className="p-2 rounded-full hover:text-[#111111] dark:hover:text-[#FFFFFF] hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
             >
               <Github size={16} />
@@ -38,7 +39,7 @@ export const Footer: React.FC = () => {
               href="https://www.linkedin.com/in/ajaiselvaraj-/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="LinkedIn profile"
+              aria-label="Ajai Selvaraj on LinkedIn"
               className="p-2 rounded-full hover:text-[#111111] dark:hover:text-[#FFFFFF] hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
             >
               <Linkedin size={16} />
@@ -47,16 +48,16 @@ export const Footer: React.FC = () => {
               href="https://x.com/ajaiselvaraj_/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="X (Twitter) profile"
+              aria-label="Ajai Selvaraj on X"
               className="p-2 rounded-full hover:text-[#111111] dark:hover:text-[#FFFFFF] hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
             >
-              <Twitter size={16} />
+              <XIcon size={16} />
             </a>
             <a
               href="https://www.instagram.com/ajaiselvaraj_/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Instagram profile"
+              aria-label="Ajai Selvaraj on Instagram"
               className="p-2 rounded-full hover:text-[#111111] dark:hover:text-[#FFFFFF] hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
             >
               <Instagram size={16} />

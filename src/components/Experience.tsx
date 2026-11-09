@@ -49,8 +49,8 @@ export const Experience: React.FC = () => {
     {
       degree: "Bachelor of Technology — Computer Science & Business Systems",
       institution: "Anna University Affiliated Institution",
-      period: "2022 — 2026",
-      status: "Final Year Student",
+      period: "2024 — 2028",
+      status: "Expected Graduation 2028",
       description: "Comprehensive curriculum combining computer science foundations with business operations, financial analysis, software engineering management, and intelligent data systems.",
       coursework: [
         "Data Structures & Algorithms",

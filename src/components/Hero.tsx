@@ -26,12 +26,12 @@ export const Hero: React.FC<HeroProps> = () => {
     {
       icon: Award,
       title: 'SUVIDHA 2026',
-      subtitle: '2nd Runner-up',
+      subtitle: 'Runner-up',
       href: '#achievements',
     },
     {
       icon: Code2,
-      title: '6+',
+      title: '6',
       subtitle: 'Flagship Systems',
       href: '#projects',
     },
@@ -57,6 +57,9 @@ export const Hero: React.FC<HeroProps> = () => {
           src="/images/ajai-silhouette-bg.png"
           alt=""
           aria-hidden="true"
+          width={1024}
+          height={512}
+          decoding="async"
           className="w-full h-full object-contain object-right filter grayscale contrast-125"
         />
       </div>
@@ -71,6 +74,9 @@ export const Hero: React.FC<HeroProps> = () => {
             src="/images/hero-wave.png"
             alt=""
             aria-hidden="true"
+            width={1024}
+            height={341}
+            decoding="async"
             className="w-full h-full object-cover object-bottom opacity-95 dark:opacity-25 dark:invert transition-all"
           />
         </div>
@@ -85,7 +91,7 @@ export const Hero: React.FC<HeroProps> = () => {
         {/* ============================================================ */}
         {/* LEFT COLUMN: Typographic Headline & Actions (col-span-5)     */}
         {/* ============================================================ */}
-        <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6 lg:pr-6 order-2 lg:order-1">
+        <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6 lg:pr-6 order-1">
           {/* Top Pill Badge */}
           <motion.div
             initial={{ opacity: 0, y: 15 }}
@@ -105,11 +111,7 @@ export const Hero: React.FC<HeroProps> = () => {
               transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="text-4xl sm:text-6xl xl:text-[4.5rem] font-bold tracking-tight text-[#111111] dark:text-[#FFFFFF] leading-[1.02]"
             >
-              Building
-              <br />
-              intelligent
-              <br />
-              systems.
+              Ajai Selvaraj
             </motion.h1>
 
             <motion.h2
@@ -118,7 +120,7 @@ export const Hero: React.FC<HeroProps> = () => {
               transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-2xl sm:text-4xl xl:text-[2.75rem] font-medium tracking-tight text-[#777777] dark:text-[#8E8E93] leading-snug pt-2"
             >
-              Creating meaningful impact.
+              Software Engineer &amp; AI Systems Developer
             </motion.h2>
           </div>
 
@@ -129,8 +131,8 @@ export const Hero: React.FC<HeroProps> = () => {
             transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
             className="text-sm sm:text-base text-[#555555] dark:text-[#A1A1A6] font-normal leading-relaxed max-w-md"
           >
-            Software Engineer &amp; AI Systems Developer specializing in real-time digital twins,
-            offline-first architectures, spatial AI, and high-reliability engineering.
+            Official portfolio of Ajai Selvaraj. I build intelligent software systems,
+            AI/ML applications, digital twins and scalable enterprise solutions.
           </motion.p>
 
           {/* Three CTA Buttons */}
@@ -173,7 +175,7 @@ export const Hero: React.FC<HeroProps> = () => {
         {/* CENTER COLUMN: Heroic Profile Portrait & Heavenly Gold Halo  */}
         {/* Hover triggers Heavenly Yellow / Gold ambient halo radiance  */}
         {/* ============================================================ */}
-        <div className="lg:col-span-4 flex items-end justify-center relative order-1 lg:order-2 self-end h-[420px] sm:h-[520px] lg:h-[580px] xl:h-[640px] group cursor-pointer">
+        <div className="lg:col-span-4 flex items-end justify-center relative order-2 self-end h-[420px] sm:h-[520px] lg:h-[580px] xl:h-[640px] group cursor-pointer">
           {/* 1. Deep Heavenly Gold Ambient Bloom (Ignites on Hover) */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[52%] w-[330px] h-[330px] sm:w-[430px] sm:h-[430px] lg:w-[480px] lg:h-[480px] xl:w-[520px] xl:h-[520px] rounded-full bg-gradient-to-tr from-[#F59E0B]/20 via-[#FBBF24]/30 to-[#FEF08A]/40 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 ease-out pointer-events-none -z-10" />
 
@@ -195,9 +197,9 @@ export const Hero: React.FC<HeroProps> = () => {
             <img
               src="/images/ajai-portrait-cutout.png"
               alt="Ajai Selvaraj — Software Engineer & AI Systems Developer"
-              width={520}
-              height={640}
-              fetchPriority="high"
+              width={1024}
+              height={972}
+              {...{ fetchpriority: 'high' }}
               loading="eager"
               className="w-auto h-full max-h-full object-contain object-bottom filter grayscale contrast-[1.06] brightness-[0.98] group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100 transition-all duration-500 ease-out drop-shadow-[0_15px_30px_rgba(0,0,0,0.12)] group-hover:drop-shadow-[0_20px_45px_rgba(245,158,11,0.30)] dark:drop-shadow-[0_15px_40px_rgba(255,255,255,0.06)] dark:group-hover:drop-shadow-[0_20px_50px_rgba(251,191,36,0.35)]"
             />

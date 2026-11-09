@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Download, FileText, CheckCircle, Printer, X, Award, Briefcase, GraduationCap } from 'lucide-react';
+import { Mail, FileText, CheckCircle, Printer, X, Award, Briefcase, GraduationCap } from 'lucide-react';
 
 export const ResumeSection: React.FC = () => {
   const [showPreview, setShowPreview] = useState(false);
@@ -60,12 +60,11 @@ export const ResumeSection: React.FC = () => {
               </button>
 
               <a
-                href="/resume.pdf"
-                download="Ajai_Selvaraj_Resume.pdf"
+                href="#contact"
                 className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs font-medium bg-[#111111] text-white dark:bg-[#FFFFFF] dark:text-[#000000] hover:opacity-90 transition-all shadow-sm active:scale-95"
               >
-                <Download size={14} />
-                <span>Download CV (PDF)</span>
+                <Mail size={14} />
+                <span>Request CV (PDF)</span>
               </a>
             </div>
           </div>
@@ -95,7 +94,7 @@ export const ResumeSection: React.FC = () => {
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle size={13} className="text-[#111111] dark:text-[#FFFFFF]" />
-              SUVIDHA 2026 2nd Runner-up (Civic AI Helpdesk)
+              SUVIDHA 2026 Runner-up (Civic AI Helpdesk)
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle size={13} className="text-[#111111] dark:text-[#FFFFFF]" />
@@ -171,10 +170,10 @@ export const ResumeSection: React.FC = () => {
                 <div className="p-4 rounded-card bg-black/[0.02] dark:bg-white/[0.03] border border-black/5 dark:border-white/5 space-y-1">
                   <div className="flex justify-between items-center text-sm font-semibold text-[#111111] dark:text-[#FFFFFF]">
                     <span>Bachelor of Technology — Computer Science & Business Systems</span>
-                    <span className="text-xs font-mono font-normal">2022 — 2026</span>
+                    <span className="text-xs font-mono font-normal">2024 — 2028</span>
                   </div>
                   <div className="text-xs text-[#777777] dark:text-[#A1A1A6]">
-                    Anna University Affiliation • Final Year Student
+                    Anna University Affiliation • Expected Graduation 2028
                   </div>
                   <div className="text-xs text-[#777777] dark:text-[#A1A1A6] pt-1">
                     Coursework: Distributed Systems, Algorithms, Machine Learning, Database Architecture, Business Analytics.
@@ -193,7 +192,7 @@ export const ResumeSection: React.FC = () => {
                     <strong className="text-[#111111] dark:text-[#FFFFFF]">Winner — Smart India Hackathon (SIH) 2025:</strong> 1st place in Grand Finale for EHV 400kV/220kV Substation Digital Twin (Team Oceanberg, Problem ID SIH25191). Built Three.js 3D viewport, 8 Mbps video recorder, and FastAPI XGBoost/LSTM telemetry forecasting.
                   </div>
                   <div className="p-3.5 rounded-control bg-black/[0.02] dark:bg-white/[0.03] border border-black/5 dark:border-white/5">
-                    <strong className="text-[#111111] dark:text-[#FFFFFF]">2nd Runner-up — SUVIDHA 2026 National Hackathon:</strong> Built AAZHI, a 10-model multimodal voice civic helpdesk with Web Speech API, Scikit-learn routing, and DBSCAN geographic hotspot clustering.
+                    <strong className="text-[#111111] dark:text-[#FFFFFF]">Runner-up — SUVIDHA 2026 National Hackathon:</strong> Built AAZHI, a 10-model multimodal voice civic helpdesk with Web Speech API, Scikit-learn routing, and DBSCAN geographic hotspot clustering.
                   </div>
                   <div className="p-3.5 rounded-control bg-black/[0.02] dark:bg-white/[0.03] border border-black/5 dark:border-white/5">
                     <strong className="text-[#111111] dark:text-[#FFFFFF]">35/35 Master Hardening Suite Pass (VIKSHANA):</strong> Architected anti-hallucination interceptor and forensic relational models across 69,841 historical Karnataka Police dockets with Neo4j graph syndicates.
